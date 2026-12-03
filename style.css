@@ -1,0 +1,45 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: hsl(212, 45%, 89%);
+    font-family: 'Outfit', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+
+}
+.card {
+    background-color: hsl(0, 0%, 100%);
+    padding: 16px 16px 40px 16px;
+    max-width: 320px;
+    border-radius: 18px;
+    text-align: center;
+
+
+}
+.imagine {
+    width: 100%;
+    border-radius: 12px;
+}
+.textH {
+    padding: 0 12px;
+    font-size: 22px;
+    margin-top: 12px;
+
+}
+.textP {
+    padding: 0 18px;
+    margin-top: 16px;
+
+}
+.spanOne {
+    color: hsl(218, 44%, 22%);
+}
+.spanTwo {
+    color: hsl(216, 15%, 48%);
+}
